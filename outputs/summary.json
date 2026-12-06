@@ -1,0 +1,30 @@
+{
+  "rows_total": 284807,
+  "frauds_total": 492,
+  "fraud_rate_total": 0.001727485630620034,
+  "train_rows": 199364,
+  "test_rows": 85443,
+  "train_frauds": 384,
+  "test_frauds": 108,
+  "test_fraud_rate": 0.0012640005617780275,
+  "time_split": "first 70% train / last 30% test (sorted by Time) to respect temporal ordering",
+  "best_strategy": "SMOTE-like oversample",
+  "best_pr_auc": 0.8100168299674899,
+  "best_roc_auc": 0.9801627138358843,
+  "investigation_cost": 10.0,
+  "min_cost_threshold": 0.99,
+  "min_cost_total": 3865.7099999999996,
+  "min_cost_missed_fraud_loss": 2535.7099999999996,
+  "min_cost_false_alarm_cost": 1330.0,
+  "min_cost_precision": 0.6466165413533834,
+  "min_cost_recall": 0.7962962962962963,
+  "min_cost_alerts": 133,
+  "no_alerts_loss": 11524.56,
+  "precision_at_100": 0.84,
+  "recall_at_100": 0.7777777777777778,
+  "notes": [
+    "V1-V28 are PCA-anonymized; interpretability and feature leakage are limited by the source.",
+    "Temporal split used (not random) to reduce leakage and expose drift.",
+    "Accuracy is misleading under 0.173% fraud rate; PR-AUC and cost used instead."
+  ]
+}
